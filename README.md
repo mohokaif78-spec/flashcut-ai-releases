@@ -1,24 +1,28 @@
 # Flash Cut AI — Windows downloads
 
-Official Windows installers and signed-update metadata. This repository does not contain the application source project, developer credentials or chat history.
+Official installer and signed-update feed for Flash Cut AI. This repository contains release files and public update metadata; it does not contain the application source project or developer account data.
 
 ## Download
 
-Get installers from [Releases](https://github.com/mohokaif78-spec/flashcut-ai-releases/releases). The connected 0.6.1 Windows beta is being prepared.
+Get the Windows x64 installer from [Releases](https://github.com/mohokaif78-spec/flashcut-ai-releases/releases).
 
-This is an unsigned beta. Actual installation and editing acceptance tests on Windows Premiere are pending. The extension manifest is restricted to Premiere 2024–2026; version compatibility has not been certified.
+The current release is an unsigned beta. Actual installation and editing acceptance tests on Windows Premiere are still pending. The CEP manifest is limited to Premiere 2024–2026; version compatibility has not been certified.
 
 ## Install
 
-1. Finish editing and close Premiere.
-2. Run the Windows x64 EXE.
-3. Open Start → Flash Cut AI → Connect Codex or Connect Claude, and sign in to your own account.
-4. Restart Premiere and open Window → Extensions → Flash Cut AI.
+1. Finish your edit and close Premiere.
+2. Run the EXE installer.
+3. Open **Start → Flash Cut AI → Connect Codex** or **Connect Claude**, and sign in to your own account.
+4. Restart Premiere and open **Window → Extensions → Flash Cut AI**.
 
-Local speech and media tools are bundled. First-use browser setup and AI account access require Internet. Your AI account/subscription is separate.
+The installer includes the local speech and media tools. First-use browser provisioning and AI account access need an Internet connection. Your AI account/subscription is separate.
 
 ## Updates
 
-Connected builds check a signed update feed, show a popup for newer versions, display download progress and verify the installer before use. After choosing Install, close Premiere; the installer opens automatically. Active edits are not forcibly stopped. Chats, projects and source footage remain separate.
+Version 0.6.1 and later connect to the official signed update feed. When a newer release is offered, the plugin shows an update popup. Download progress is shown inside Premiere. After verification, choose Install, finish editing and close Premiere; the Windows installer opens automatically after Premiere exits.
 
-The earlier unconfigured 0.6.0 beta needs one manual upgrade to a connected version. No Mac installer is included.
+An older 0.6.0 beta with no server configured needs this connected release installed manually once. Chats, source footage and project assets remain separate from application updates.
+
+[Update feed](https://mohokaif78-spec.github.io/flashcut-ai-releases/latest.json)
+
+The signed update manifest authenticates releases; it is separate from Windows Authenticode signing. This beta may show Windows security prompts.
